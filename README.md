@@ -22,7 +22,7 @@ Vibe Matcher is a small AI project that matches your outfits to your mood, or vi
 
 1. **Clone the project**
    ```bash
-   git clone https://github.com/<your-username>/vibe-matcher.git
+   git clone https://github.com/iamdivyanshukumar/Vibe_Matcher.git
    cd vibe-matcher
    ```
 
